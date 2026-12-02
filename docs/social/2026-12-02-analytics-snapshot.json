@@ -1,0 +1,17 @@
+{
+  "visits_total": {
+    "value": 338
+  },
+  "d20261202_visits": {
+    "value": 1
+  },
+  "src_fb": {
+    "value": 16
+  },
+  "src_tg": {
+    "value": 1
+  },
+  "evt_wa_click": 1,
+  "fetched_at": "2026-12-02 10:21+0800",
+  "note": "Wed morning routine post-deploy: p119 water-bottle tip live on main/gh-pages (133b486 / 4786dd7); mall atrium 示意 art with cream and sage unbranded portable water bottles; HKO sunny periods, warm in the day, light to moderate easterly winds, 22-26C E wind 2-3, RH 65-90 PSR low, TKO 26C HKO 24C RH 74% UV 2 low ~10:02, no warning in force; outlook mainly fine and hot tomorrow, windier Friday, Saturday one or two rain patches, then humid and rather warm for a day or two; 易租 untouched; no FB login; no merchant WA; Abacus via /get after deploy"
+}
