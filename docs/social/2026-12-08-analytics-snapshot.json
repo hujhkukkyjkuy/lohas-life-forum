@@ -1,0 +1,18 @@
+{
+  "visits_total": {
+    "value": 341
+  },
+  "d20261208_visits": {
+    "value": 0,
+    "note": "計數器尚不存在，按規則當 0"
+  },
+  "src_fb": {
+    "value": 16
+  },
+  "src_tg": {
+    "value": 1
+  },
+  "evt_wa_click": 1,
+  "fetched_at": "2026-12-08 10:32+0800",
+  "note": "Tue morning routine post-deploy: p123 shoe-covers tip live on main/gh-pages (0c03de0 / 231ea02); mall atrium 示意 art with cream and sage unbranded packable waterproof shoe covers and a plain drawstring pouch; HKO mainly cloudy with a few showers, evening coastal mist, light to moderate S-SE winds, 25-27C S-SE wind 2-3, RH 80-95 PSR medium, TKO 24C HKO 25C RH 94% UV 0.4 low ~10:02, no warning in force; outlook tomorrow turning NE with a few showers and a significant temperature drop, then a couple of cloudy rainy days with urban min around 16-17C; 易租 untouched; no FB login; no merchant WA; Abacus via /get after deploy"
+}
